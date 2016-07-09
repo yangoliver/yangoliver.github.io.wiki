@@ -1,6 +1,6 @@
 This is the writing backlog for [Oliver Yang's Blog](http://oliveryang.net). 
 
-* Article
+## Article
 
   0. [CHN] Linux block device - 2
   0. [CHN] Leadership pipeline reading notes by applying how to read a book.
@@ -15,6 +15,7 @@ This is the writing backlog for [Oliver Yang's Blog](http://oliveryang.net).
   0. [CHN] NUMA optimization in Linux - 2
   0. [ENG] Interrupt serials - 1
 
-* FAQ
+# FAQ
+ 
   0. [ENG] Linux perf tools
   
