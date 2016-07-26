@@ -4,6 +4,7 @@ This is the writing backlog for [Oliver Yang's Blog](http://oliveryang.net).
 
   0. [CHN] Linux block device - 2
   0. [CHN] Linux block device - 3 : blktrace related.
+  0. [CHN] Linux block device - 4 : blkmq related
   0. [CHN] Leadership pipeline reading notes by applying how to read a book.
   0. [CHN] NMI watchdog pitfalls
   0. [CHN] Linux File system basic - 6
