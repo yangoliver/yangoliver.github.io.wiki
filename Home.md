@@ -2,19 +2,35 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
 
 ## In Progress
 
-  0. [Writing] Linux block device - 2 - in progress
-  0. [Coding] my tools - systemtap tools for panic, kgdb, sysrq
-  0. [Coding] myconfig - config files updates (spell check)
+  0. [Writing] Linux block device - 2
+  0. [Coding] my tools
+     
+     systemtap tools for panic, kgdb, sysrq
+
+  0. [Coding] myconfig
+     
+     config files updates (spell check)
 
 ## Pending
 
   0. [Writing] Linux perf tools
-      Overloaded tips
-      stop building hacks
-  0. [Writing] Linux block device - 3 : blktrace related.
-  0. [Writing] Linux block device - 4 : blkmq related
-  0. [Writing] How to learn a new technical area : master unknown unknown
-  0. [Writing] Leadership pipeline reading notes by applying how to read a book.
+      
+     Overloaded tips
+      
+     stop building hacks
+
+  0. [Writing] Linux block device - 3
+
+     blktrace related.
+  0. [Writing] Linux block device - 4
+ 
+     blkmq related
+  0. [Writing] How to learn a new technical area
+
+     master unknown unknown
+  0. [Writing] Leadership pipeline reading notes
+
+     by applying how to read a book.
   0. [Writing] NMI watchdog pitfalls
   0. [Writing] Linux File system basic - 6
   0. [Writing] Crash pcie tree commands
