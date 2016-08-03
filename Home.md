@@ -15,9 +15,8 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
 
   0. [Writing] Linux perf tools
       
-     Overloaded tips
-      
-     stop building hacks
+     - Overloaded tips
+     - stop building hacks
 
   0. [Writing] Linux block device - 3
 
