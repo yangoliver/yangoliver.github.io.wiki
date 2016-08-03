@@ -5,11 +5,10 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
   0. [Writing] Linux block device - 2
   0. [Coding] my tools
      
-     systemtap tools for panic, kgdb, sysrq
+      - systemtap tools for panic, kgdb, sysrq
 
   0. [Coding] myconfig
-     
-     config files updates (spell check)
+     - config files updates (spell check)
 
 ## Pending
 
