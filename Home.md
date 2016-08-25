@@ -9,8 +9,7 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
 
   0. [Writing] How to learn a new technical area
      - master unknown unknown
-  0. [Writing] Linux perf tools     
-     - Overloaded tips
+  0. [Writing] Linux perf tools
      - stop building hacks
   0. [Writing] Softlockup debug
      - with pending signal example
