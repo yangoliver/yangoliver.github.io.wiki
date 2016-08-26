@@ -8,6 +8,7 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
 
 ## Pending
 
+  0. [Writing] Memory barrier bug.
   0. [Writing] How to learn a new technical area
      - master unknown unknown
   0. [Writing] Softlockup debug
