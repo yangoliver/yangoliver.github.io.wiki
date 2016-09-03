@@ -2,7 +2,7 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
 
 ## In Progress
 
-  0. [Writing] Scrum training - 1 
+  0. [Writing] 7 habits notes - 1
   0. [Writing] Linux block device - 4
      - blktrace related.
 
