@@ -2,7 +2,6 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
 
 ## In Progress
 
-  0. [Writing] 7 habits notes - 1
   0. [Writing] Linux block device - 4
      - blktrace related.
 
@@ -13,6 +12,7 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
      - master unknown unknown
   0. [Writing] Softlockup debug
      - with pending signal example
+  0. [writing] Cloud computing mind map
   0. [Writing] Linux block device - 5
      - blkmq related
   0. [Writing] Leadership pipeline reading notes
