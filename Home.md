@@ -2,7 +2,7 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
 
 ## In Progress
 
-  0. [Writing] Linux block device - 4
+  0. [Writing] Linux block device - 5
      - blktrace related.
 
 ## Pending
@@ -13,7 +13,7 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
   0. [Writing] Softlockup debug
      - with pending signal example
   0. [writing] Cloud computing mind map
-  0. [Writing] Linux block device - 5
+  0. [Writing] Linux block device - 6
      - blkmq related
   0. [Writing] Leadership pipeline reading notes
      - by applying how to read a book.
