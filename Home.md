@@ -2,11 +2,11 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
 
 ## In Progress
 
-  0. [Writing] Linux block device - 7
-     - ioscheduler
+  0. [Writing] Linux Memory Pressure - 1
 
 ## Pending
-
+  0. [Writing] Linux block device - 7
+     - ioscheduler
   0. [Writing] Memory barrier bug.
   0. [Writing] How to learn a new technical area
      - master unknown unknown
