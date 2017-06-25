@@ -5,6 +5,8 @@ This is the github backlogs for [Oliver Yang](http://oliveryang.net).
   0. [Writing] Linux Memory Pressure - 1
 
 ## Pending
+  0. [Writing] TLB -1
+     - https://github.com/torvalds/linux/commits/master/Documentation/x86/tlb.txt
   0. [Writing] Linux block device - 7
      - ioscheduler
   0. [Writing] Memory barrier bug.
